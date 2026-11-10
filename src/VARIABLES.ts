@@ -73,7 +73,7 @@ export const VARIABLES = {
 
   // BACKGROUND GRID & WATERMARK TEXT ("IQ" in white-gray background)
   background: {
-    showGrid: true,
+    showGrid: false,
     watermarkPrimary: 'IQ',
     watermarkSecondary: '9000IQPlay',
   },
@@ -95,7 +95,7 @@ export const VARIABLES = {
       rightTop: 'minecraft',
       rightBottom: 'ida · c++ · .net',
     },
-    exploreButtonText: 'Explore Work',
+    exploreButtonText: 'explore',
   },
 
   // 3D AVATAR COMPANION & ACTIVE SCROLL BUBBLE (MINECRAFT FONT, TRANSPARENT BG)
@@ -122,7 +122,7 @@ export const VARIABLES = {
 
   // SECTION 2: WHAT I BUILD (EXPERTISE & LUCIDE ICONS)
   expertise: {
-    badge: 'cpu go brr',
+    badge: 'portfolio',
     title: 'how i waste time',
     tagline: 'reverse engineering · native jni · drm · imgui.cpp',
     items: [
@@ -141,7 +141,7 @@ export const VARIABLES = {
       {
         num: '02',
         title: 'cloud computing',
-        focus: 'saas',
+        focus: 'SaaS',
         iconName: 'Cloud',
         tags: [
           'performance management in web',
@@ -180,7 +180,7 @@ export const VARIABLES = {
   // SECTION 3: IDENTITY & GAMING TIERS
   identity: {
     badge: 'alts',
-    title: 'L opsec',
+    title: 'focus tag',
     tagline: 'CrucibleXD · 9000IQPlay · rackeldevs',
     items: [
       {
@@ -200,9 +200,9 @@ export const VARIABLES = {
       {
         num: '03',
         handle: 'rackeldevs',
-        role: 'alias 2',
+        role: 'dev alias',
         iconName: 'Code2',
-        tags: ['yeah'],
+        tags: ['web development'],
       },
     ] as IdentityItem[],
   },
