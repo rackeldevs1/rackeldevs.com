@@ -41,9 +41,9 @@ export interface ThemeOption {
 export const VARIABLES = {
   // META / HEAD
   meta: {
-    siteTitle: 'rackeldevs — Systems & Minecraft LT2 Portfolio',
+    siteTitle: 'rackeldevs.com',
     siteDescription:
-      'Portfolio of rackeldevs — reverse engineering, multi-SaaS development, Java, Dear ImGui, and Minecraft LT2 combat.',
+      'its a website dawg what do ya expect',
   },
 
   // THEME SWITCHER (TOP RIGHT — BLUE, YELLOW, PURPLE)
@@ -81,19 +81,19 @@ export const VARIABLES = {
   // SECTION 1: HERO & AVATAR
   hero: {
     brandName: 'rackeldevs',
-    topContactButtonText: 'Contact',
+    topContactButtonText: 'contact',
     skills: [
-      'Reverse Engineering',
-      'Multi-SaaS',
-      'Java',
-      'ImGui',
-      'LT2 Mace',
+      'ida demon',
+      'minecraft',
+      'java',
+      'reverse engineering',
+      'websites',
     ],
     floatingBadges: {
-      leftTop: 'CrucibleXD',
+      leftTop: 'noskid.today',
       leftBottom: '9000IQPlay',
-      rightTop: 'LT2 Mace',
-      rightBottom: 'Java · ImGui · SaaS',
+      rightTop: 'minecraft',
+      rightBottom: 'ida · c++ · .net',
     },
     exploreButtonText: 'Explore Work',
   },
@@ -110,61 +110,68 @@ export const VARIABLES = {
       'opsec level: accept all cookies',
       'nah, id lose',
       '9000iqplay is a cool alias',
+      'six seven:sob:',
+      'wemmbu pls upload',
+      'woah WOAH',
+      'self embodiement of dumb',
+      'hihihi',
+      'is a bad speaker :son:',
+      'sry im high ignore ts',
     ],
   },
 
   // SECTION 2: WHAT I BUILD (EXPERTISE & LUCIDE ICONS)
   expertise: {
-    badge: 'Engineering & Architecture',
-    title: 'What I Build',
-    tagline: 'Reverse Engineering · Multi-SaaS · Java · ImGui',
+    badge: 'cpu go brr',
+    title: 'how i waste time',
+    tagline: 'reverse engineering · native jni · drm · imgui.cpp',
     items: [
       {
         num: '01',
-        title: 'Reverse Engineering',
-        focus: 'Native Systems',
+        title: 'reverse engineering',
+        focus: 'native code',
         iconName: 'Binary',
         tags: [
-          'Binary Analysis',
-          'Memory Research',
-          'C++ & Assembly',
-          'Protocol Analysis',
+          'static analysis',
+          'memory dumping',
+          'assembly > pseudocode',
+          'mewing',
         ],
       },
       {
         num: '02',
-        title: 'Multi-SaaS Development',
-        focus: 'Cloud Platforms',
+        title: 'cloud computing',
+        focus: 'saas',
         iconName: 'Cloud',
         tags: [
-          'Scalable Web Apps',
-          'Multi-Tenant Systems',
-          'Realtime APIs',
-          'Modern UI',
+          'performance management in web',
+          'multi tenant systems',
+          'custom apis',
+          'using ai (effiency bro)',
         ],
       },
       {
         num: '03',
-        title: 'Java Engineering',
-        focus: 'JVM & Performance',
+        title: 'java dev',
+        focus: 'yeah',
         iconName: 'Server',
         tags: [
-          'High-Concurrency JVM',
-          'Custom Clients',
-          'Bytecode Systems',
-          'Backend Services',
+          'for obfuscation',
+          'custom guis',
+          'aurafarming',
+          'auth in java and obf',
         ],
       },
       {
         num: '04',
-        title: 'ImGui & Graphics',
-        focus: 'Native Overlays',
+        title: 'imgui graphics',
+        focus: 'native rendering',
         iconName: 'Monitor',
         tags: [
-          'Dear ImGui',
-          'DirectX & OpenGL',
-          'Custom Shaders',
-          'High-FPS UI',
+          'dear imgui',
+          'opengl directx vulkan',
+          'shaders',
+          'guwuass morphism',
         ],
       },
     ] as ExpertiseItem[],
@@ -172,51 +179,51 @@ export const VARIABLES = {
 
   // SECTION 3: IDENTITY & GAMING TIERS
   identity: {
-    badge: 'Minecraft & Handles',
-    title: 'Identity & Tiers',
-    tagline: 'CrucibleXD · 9000IQPlay · LT2 Mace',
+    badge: 'alts',
+    title: 'L opsec',
+    tagline: 'CrucibleXD · 9000IQPlay · rackeldevs',
     items: [
       {
         num: '01',
         handle: 'CrucibleXD',
-        role: 'Primary Minecraft IGN',
+        role: 'minecraft username',
         iconName: 'Swords',
-        tags: ['LT2 Mace', 'Competitive Combat', 'Custom Shaders'],
+        tags: ['mace', 'sword', 'SCAMMING!1'],
       },
       {
         num: '02',
         handle: '9000IQPlay',
-        role: 'Alternate IGN',
+        role: 'alias',
         iconName: 'Brain',
-        tags: ['High-Tempo PvP', 'Movement & Pearls', 'Strategy'],
+        tags: ['obfuscation', 'deobf', 'ghidra'],
       },
       {
         num: '03',
         handle: 'rackeldevs',
-        role: 'Engineering & SaaS',
+        role: 'alias 2',
         iconName: 'Code2',
-        tags: ['Reverse Engineering', 'Multi-SaaS', 'Java & ImGui'],
+        tags: ['yeah'],
       },
     ] as IdentityItem[],
   },
 
   // SECTION 4: DIRECT CONTACT & SOCIALS
   contact: {
-    badge: 'Direct Contact',
-    title: 'Get in Touch',
+    badge: 'contact me',
+    title: 'lets connect',
     discordHandle: 'godlovesrachel',
     email: 'rackeldevs@rackeldevs.com',
-    sendEmailButtonText: 'Send Email',
-    backToTopText: 'Back to Top',
-    copiedToastPrefix: 'Copied',
+    sendEmailButtonText: 'send mail',
+    backToTopText: 'back',
+    copiedToastPrefix: 'copied',
   },
 
   // BOTTOM NAVIGATION DOCK
   navigation: [
-    { id: 'intro', label: 'Intro', dot: 'bg-sky-400' },
-    { id: 'expertise', label: 'Expertise', dot: 'bg-[#d94e1f]' },
-    { id: 'identity', label: 'Gaming', dot: 'bg-emerald-400' },
-    { id: 'contact', label: 'Contact', dot: 'bg-amber-500' },
+    { id: 'intro', label: 'header', dot: 'bg-sky-400' },
+    { id: 'expertise', label: 'exp', dot: 'bg-[#d94e1f]' },
+    { id: 'identity', label: 'section 3', dot: 'bg-emerald-400' },
+    { id: 'contact', label: 'contact', dot: 'bg-amber-500' },
   ] as NavigationItem[],
 
   // SMOOTH SCROLL & MOBILE TOUCH INERTIA SETTINGS
