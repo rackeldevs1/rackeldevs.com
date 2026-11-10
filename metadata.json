@@ -1,0 +1,6 @@
+{
+  "name": "rackeldevs — Systems & Minecraft LT2 Portfolio",
+  "description": "Minimal parallax portfolio for rackeldevs (CrucibleXD / 9000IQPlay) featuring 3D shadered renders, reverse engineering, multi-SaaS architecture, Java/JVM, Dear ImGui, and LT2 Mace mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
